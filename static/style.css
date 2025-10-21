@@ -1,0 +1,98 @@
+/* Global Styles */
+body {
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  color: #333;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  padding: 100px 0;
+}
+
+/* Card */
+.card {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+/* Chat Area */
+.chat-area {
+  height: 420px;
+  overflow-y: auto;
+  background: #fdfdff;
+  padding: 20px;
+  border-radius: 0.75rem;
+}
+
+/* Messages */
+.msg {
+  display: flex;
+  margin-bottom: 14px;
+  gap: 12px;
+}
+
+.msg .avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e9eefb;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:600;
+  font-size: 0.9rem;
+}
+
+.msg .bubble {
+  max-width: 75%;
+  padding: 14px 16px;
+  border-radius: 16px;
+  line-height: 1.4;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.msg.user .bubble {
+  background: #0d6efd;
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 6px;
+}
+
+.msg.bot .bubble {
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #eef2ff;
+  border-bottom-left-radius: 6px;
+}
+
+.msg .time {
+  font-size: 0.72rem;
+  color: #6b7280;
+  margin-top: 3px;
+}
+
+.system-message {
+  text-align: center;
+  background: transparent;
+}
+
+/* Footer */
+footer hr {
+  margin: 1rem 0;
+  border-color: #dee2e6;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .chat-area { height: 380px; padding: 14px; }
+  .hero-section { padding: 70px 0; }
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Us - B.S. Abdur Rahman Crescent Institute</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="{{ url_for('home') }}">Crescent Institute</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('home') }}">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('about') }}">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('courses') }}">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('admissions') }}">Admissions</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('contact') }}">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero-section text-center text-white d-flex align-items-center">
+    <div class="container">
+      <h1 class="display-5 fw-bold">About Us</h1>
+      <p class="lead mb-4">Discover our journey, mission, and the values that drive us.</p>
+    </div>
+  </section>
+
+  <!-- About Content -->
+  <main class="container py-5">
+    <div class="row">
+      <div class="col-lg-6">
+        <h2>Our Journey</h2>
+        <p>Established in 1984, B.S. Abdur Rahman Crescent Institute of Science and Technology is a renowned institution located in the greenest spot of Chennai near Tambaram. Over the years, we have evolved into a leading center for higher education, offering a wide range of undergraduate, postgraduate, and doctoral programs.</p>
+      </div>
+      <div class="col-lg-6">
+        <h2>Our Vision</h2>
+        <p>To be a leader in education, training, and research in multidisciplinary areas, contributing to the socio-economic progress of the country in a sustainable manner.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center text-muted py-4">
+    <p>&copy; 2025 B.S. Abdur Rahman Crescent Institute of Science & Technology</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
